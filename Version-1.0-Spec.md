@@ -3,7 +3,8 @@
 ## Functionality Requirements
 
 - Initializing a WebAudio object creates an empty queue.
-- Queue items are Track() objects and are added using the addQueue() method
+- A page can contain a UI queue, which shows the tracks that are lined up to be played.
+- A page can contain tracks, which can be added to the queue.
 - WebAudio.addQueue accepts a JSON object containing information about the track to be added. It accepts the following key value pairs
  - location (string) - a URL
  - media - an Audio element
