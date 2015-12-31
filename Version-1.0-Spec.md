@@ -9,6 +9,6 @@
  - media - an Audio element
  - title (string) - the displayable title
 - A WebAudio object has a retrievable variable `WebAudio.playing` which returns a boolean value.
-- A WebAudio object fires custom events as it moves through the queue. 
- - 
+- A WebAudio object fires custom events as it moves through the queue that the programmer can use to trigger UI updates
+- There must be some way to easily visualize a queue, but AudioJS does not enforce any rules about your HTML structure.
 
